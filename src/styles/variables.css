@@ -1,0 +1,27 @@
+:root {
+  --bg-deep: #0a0e17;
+  --bg-primary: #0f1726;
+  --bg-card: #151d2e;
+  --accent: #00b4d8;
+  --accent-glow: #48cae4;
+  --accent-dim: #0077a0;
+  --gold: #f0c040;
+  --gold-glow: #f5d060;
+  --text-primary: #e8edf3;
+  --text-secondary: #8899aa;
+  --text-dim: #556677;
+  --danger: #e63946;
+  --warning: #f4a261;
+  --success: #2ec4b6;
+
+  --font-display: "Microsoft YaHei", "PingFang SC", "Noto Sans SC", sans-serif;
+  --font-mono: "Cascadia Code", "Fira Code", "Consolas", monospace;
+
+  --nav-height: 56px;
+  --transition-fast: 0.2s ease;
+  --transition-normal: 0.4s ease;
+  --transition-slow: 0.8s ease;
+
+  --shadow-glow: 0 0 20px rgba(0, 180, 216, 0.3);
+  --shadow-gold: 0 0 20px rgba(240, 192, 64, 0.3);
+}

@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(unzip -p \"黄委会汇报材料-汇报新模式.docx\" word/document.xml)",
+      "Bash(sed 's/<[^>]*>//g')",
+      "Bash(ls -laR \"d:/ACloudData/2026/古贤/\")",
+      "Read(//d/ACloudData/2026/古贤/**)",
+      "Bash(python -c ' *)",
+      "Bash(unzip -p \"d:/ACloudData/2026/古贤/New presentation/黄委会汇报材料-汇报新模式.docx\" word/document.xml)",
+      "Bash(npm --version)",
+      "Bash(npm install *)",
+      "Bash(npx vite *)"
+    ]
+  }
+}
